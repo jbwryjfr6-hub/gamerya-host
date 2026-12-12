@@ -1,4 +1,5 @@
 CACHE MANIFEST
+# gamerya-clean-20261212
 # gamerya-navigation-v4-20261212
 
 CACHE:
@@ -9,6 +10,7 @@ Gamewya.png
 700/version-selector.html
 900/version-selector.html
 css/version-selector.html
+payloads/index.html
 
 NETWORK:
 *

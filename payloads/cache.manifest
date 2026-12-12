@@ -1,0 +1,11 @@
+CACHE MANIFEST
+# gamerya-payloads-standalone-20261212
+
+CACHE:
+index.html
+disable-updates.bin
+enable-updates.bin
+../Gamewya.png
+
+NETWORK:
+*

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" manifest="cache.manifest">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMERYA // PAYLOADS</title>
+    <link rel="icon" type="image/png" href="../Gamewya.png">
+    <style>
+        * { -webkit-box-sizing: border-box; box-sizing: border-box; margin: 0; padding: 0; }
+        html, body { min-height: 100%; background: #050505; color: #f5f5f5; font-family: 'Segoe UI', Arial, Helvetica, sans-serif; }
+        body {
+            background-color: #050505;
+            background-image:
+                radial-gradient(ellipse at top right, rgba(200, 15, 15, 0.22), transparent 55%),
+                radial-gradient(ellipse at bottom left, rgba(160, 10, 10, 0.18), transparent 55%),
+                repeating-linear-gradient(-45deg, rgba(255, 26, 26, 0.035) 0px, rgba(255, 26, 26, 0.035) 2px, transparent 2px, transparent 10px);
+            display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column;
+            min-height: 100vh; padding: 18px 24px;
+        }
+        .app { width: 100%; max-width: 1100px; margin: 0 auto; -webkit-flex: 1 0 auto; flex: 1 0 auto; display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; }
+        .bar {
+            display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between; -webkit-align-items: center; align-items: center;
+            padding: 10px 16px; border: 1.5px solid #ff1a1a; border-radius: 6px;
+            background: linear-gradient(90deg, rgba(180, 15, 15, 0.35) 0%, rgba(18, 4, 4, 0.92) 60%, rgba(10, 4, 4, 0.95) 100%);
+            box-shadow: 0 0 18px rgba(255, 26, 26, 0.28);
+            font-family: Consolas, "Liberation Mono", monospace; font-size: 14px; letter-spacing: .08em; text-transform: uppercase;
+        }
+        .bar b { color: #ff2a2a; }
+        .back-link { color: #f5f5f5; text-decoration: none; border: 1px solid rgba(255, 42, 42, 0.7); padding: 4px 12px; border-radius: 4px; font-size: 13px; }
+        .back-link:hover, .back-link:focus { background: rgba(255, 26, 26, 0.25); border-color: #fff; outline: 0; }
+        .hero { margin-top: 24px; }
+        .kicker { color: #ff2a2a; font-family: Consolas, monospace; font-size: 14px; margin-bottom: 8px; }
+        h1 { font-size: 38px; font-weight: 700; margin-bottom: 8px; }
+        h1 em { color: #ff2a2a; font-style: normal; }
+        .sub { color: #b5b5b5; font-size: 16px; }
+        .status-box {
+            margin-top: 20px; padding: 14px 18px;
+            background: rgba(12, 4, 4, 0.86); border: 1.5px solid rgba(175, 20, 20, 0.52); border-radius: 8px;
+            box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.8), 0 0 16px rgba(255, 20, 20, 0.15);
+            font-size: 17px; color: #ff2a2a;
+        }
+        .menu {
+            margin-top: 20px; padding: 18px;
+            background: rgba(12, 4, 4, 0.86); border: 1.5px solid rgba(175, 20, 20, 0.52); border-radius: 8px;
+            box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.8), 0 0 16px rgba(255, 20, 20, 0.15);
+        }
+        .menu-title { font-size: 16px; color: #f5f5f5; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid rgba(175, 20, 20, 0.45); }
+        .grid { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; }
+        .btn {
+            display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: space-between; justify-content: space-between;
+            width: 49%; margin-right: 2%; margin-bottom: 12px; padding: 18px 20px;
+            background: rgba(18, 6, 6, 0.85); border: 1.5px solid rgba(175, 20, 20, 0.55); border-radius: 8px;
+            color: #fff; font-size: 19px; font-weight: 600; cursor: pointer; text-align: right;
+        }
+        .btn:nth-child(2n) { margin-right: 0; }
+        .btn:hover, .btn:focus {
+            background: rgba(45, 5, 5, 0.85); border-color: #ffffff;
+            box-shadow: 0 0 10px #ff1a1a, 0 0 22px rgba(255, 20, 20, 0.85), inset 0 0 14px rgba(255, 26, 26, 0.4);
+            outline: 0;
+        }
+        .btn small { display: block; font-size: 13px; color: #b5b5b5; font-weight: 400; margin-top: 4px; }
+        .btn .tag { color: #ff2a2a; font-family: Consolas, monospace; font-size: 14px; font-weight: 700; }
+        .foot {
+            margin-top: auto; padding: 16px 4px 4px; border-top: 1px solid rgba(175, 20, 20, 0.4);
+            text-align: center; font-size: 14px; color: #9a8585;
+        }
+        .foot a { color: #f5f5f5; text-decoration: none; }
+        .foot a:hover, .foot a:focus { color: #ff2a2a; }
+        @media (max-width: 720px) {
+            .btn { width: 100%; margin-right: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="app">
+        <header class="bar">
+            <span><b>GAMERYA</b> | كيمريا // PAYLOADS</span>
+            <a class="back-link" href="../index.html">&#8592; الرئيسية</a>
+        </header>
+
+        <section class="hero" dir="rtl">
+            <p class="kicker" dir="ltr">$ ./send-payload --binloader 9090</p>
+            <h1>خيار <em>البيلودات</em> المنفصل</h1>
+            <p class="sub">يعمل على أي تحديث بعد تفعيل GoldHEN (تأكد من تفعيل BinLoader Server في إعدادات GoldHEN على المنفذ 9090).</p>
+        </section>
+
+        <div class="status-box" id="status" dir="rtl">جاهز — اختر البيلود لإرساله إلى جهاز PS4</div>
+
+        <section class="menu" dir="rtl">
+            <div class="menu-title">البيلودات المتاحة</div>
+            <div class="grid">
+                <button class="btn" onclick="sendPayload('disable-updates.bin', 'Disable Updates (إيقاف التحديثات)')">
+                    <span>Disable Updates — إيقاف التحديثات<small>حظر تحديثات النظام التلقائية</small></span>
+                    <span class="tag">[ SEND ]</span>
+                </button>
+                <button class="btn" onclick="sendPayload('enable-updates.bin', 'Enable Updates (تفعيل التحديثات)')">
+                    <span>Enable Updates — تفعيل التحديثات<small>السماح بتحديثات النظام</small></span>
+                    <span class="tag">[ SEND ]</span>
+                </button>
+            </div>
+        </section>
+
+        <footer class="foot" dir="rtl">
+            من تطوير <b style="color:#ff2a2a;">JAAFAR</b> &bull; <a href="https://www.instagram.com/e.x9u/" target="_blank" rel="noopener">Instagram: @e.x9u</a>
+        </footer>
+    </div>
+
+    <script>
+        function setStatus(msg, color) {
+            var el = document.getElementById('status');
+            el.textContent = msg;
+            el.style.color = color || '#ff2a2a';
+        }
+
+        function sendPayload(file, label) {
+            setStatus('جاري تحميل ' + label + '...', '#f1c40f');
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', file, true);
+            xhr.responseType = 'arraybuffer';
+            xhr.onload = function () {
+                if (xhr.status !== 200 && xhr.status !== 0) {
+                    setStatus('فشل قراءة الملف: ' + file, '#ff6b6b');
+                    return;
+                }
+                var data = xhr.response;
+                var sender = new XMLHttpRequest();
+                sender.open('POST', 'http://127.0.0.1:9090', true);
+                sender.onload = function () {
+                    setStatus('تم إرسال ' + label + ' بنجاح!', '#6bff95');
+                };
+                sender.onerror = function () {
+                    setStatus('تعذر الاتصال بـ GoldHEN (تأكد من تفعيل GoldHEN و BinLoader 9090)', '#ff6b6b');
+                };
+                sender.send(data);
+            };
+            xhr.onerror = function () {
+                setStatus('خطأ أثناء تحميل البيلود من الكاش.', '#ff6b6b');
+            };
+            xhr.send();
+        }
+    </script>
+</body>
+</html>

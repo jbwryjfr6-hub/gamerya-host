@@ -75,6 +75,30 @@
             width: 0.9em;
         }
 
+        
+        .payloads-pill {
+            position: absolute;
+            top: 27.6%;
+            right: 25.5%;
+            padding: 0.35em 1.1em;
+            font-size: 1.15vw;
+            font-size: min(1.15vw, 2.05vh);
+            font-weight: 700;
+            color: #fff;
+            text-decoration: none;
+            background: rgba(150, 10, 10, 0.55);
+            border: 1.5px solid #ff2a2a;
+            border-radius: 999px;
+            -webkit-box-shadow: 0 0 10px rgba(255, 26, 26, 0.55);
+            box-shadow: 0 0 10px rgba(255, 26, 26, 0.55);
+            z-index: 10;
+        }
+        .payloads-pill:hover, .payloads-pill:focus {
+            background: rgba(255, 26, 26, 0.85);
+            border-color: #ffffff;
+            outline: none;
+        }
+    
         /* 2x4 routes grid inside the dark carbon frame */
         .routes-grid {
             position: absolute;
@@ -248,6 +272,7 @@
 </head>
 <body>
     <div class="stage">
+        <a class="payloads-pill" href="payloads/index.html">PAYLOADS // البيلودات</a>
         <div class="controls-hint" aria-hidden="true">
             <span class="key-pill">&#8593;&#8595;</span>move<span class="spacer"></span><span class="key-pill">&#10005;</span>select
         </div>
