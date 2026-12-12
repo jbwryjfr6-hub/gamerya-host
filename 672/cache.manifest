@@ -1,0 +1,18 @@
+CACHE MANIFEST
+# gamerya-payloads-v2-20261212
+# resource-path-fix-20261021-main-v2
+# offline-manifests-v1-20261021
+# v1.8 - goldhen b18.14 offline-assets-20261003
+
+CACHE:
+goldhen10.bin
+index.html
+pl_loader.js
+goldhen.bin
+disable-updates.bin
+enable-updates.bin
+../Gamewya.png
+
+
+NETWORK:
+*
